@@ -8,18 +8,20 @@ Input Image → Face Detection (MTCNN) → EfficientNet-B4 → Real / Fake
 
 ## 🗂️ Project Structure
 
+```text
 deepfake-detector/
-├── data/               # Dataset (not tracked)
+├── data/                     # Dataset (not tracked)
 ├── models/
-│   ├── model.py        # EfficientNet-B4 classifier
-│   ├── train.py        # Training pipeline
-│   └── gan.py          # Mini DCGAN architecture
+│   ├── model.py              # EfficientNet-B4 classifier
+│   ├── train.py              # Training pipeline
+│   └── gan.py                # Mini DCGAN architecture
 ├── utils/
-│   ├── preprocess.py   # Image transforms
-│   └── dataset.py      # Custom PyTorch Dataset
+│   ├── preprocess.py         # Image transforms
+│   └── dataset.py            # Custom PyTorch Dataset
 ├── api/
-│   └── app.py          # Flask REST API
+│   └── app.py                # Flask REST API
 └── README.md
+```
 
 ## ⚙️ Setup
 
